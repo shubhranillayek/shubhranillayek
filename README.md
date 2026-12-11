@@ -39,7 +39,7 @@ Python, JavaScript, Flask, FastAPI, Django, MongoDB, PostgreSQL, SQLite, Docker,
 ## Open source and latest work
 
 <!-- AUTO-STATS:START -->
-- **26 public repositories** on GitHub
+- **27 public repositories** on GitHub
 - **15 open-source pull requests merged** so far (agentest, Tadpole, GENesis-AGI, Namma-Agent, pulse, telesma)
 
 **Latest from the blog**
@@ -50,11 +50,11 @@ Python, JavaScript, Flask, FastAPI, Django, MongoDB, PostgreSQL, SQLite, Docker,
 
 **Recently updated projects**
 
+- [krishna-home](https://github.com/shubhranillayek/krishna-home) · HTML · updated 2026-12-11
 - [billdesk](https://github.com/shubhranillayek/billdesk) · Python · updated 2026-12-10
 - [ai-placement-career-system](https://github.com/shubhranillayek/ai-placement-career-system) · Python · updated 2026-12-08
 - [ai-email-template-generator](https://github.com/shubhranillayek/ai-email-template-generator) · JavaScript · updated 2026-11-20
 - [iplwale](https://github.com/shubhranillayek/iplwale) · updated 2026-11-20
-- [shell](https://github.com/shubhranillayek/shell) · updated 2026-11-20
 <!-- AUTO-STATS:END -->
 
 This section updates itself daily via GitHub Actions — repo count, merged PRs, latest blog posts and recently updated projects come straight from the GitHub API and my blog, so the numbers here are never hand-typed.
