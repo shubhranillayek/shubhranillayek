@@ -44,9 +44,9 @@ Python, JavaScript, Flask, FastAPI, Django, MongoDB, PostgreSQL, SQLite, Docker,
 
 **Latest from the blog**
 
+- [WhatsApp Automation for Small Shops in India: Real Cost and n8n Setup](https://shubhranillayek.github.io/blog/whatsapp-automation-small-shops-india-cost/)
+- [How to Keep a Telegram Bot Online 24x7 for Free (Python Guide)](https://shubhranillayek.github.io/blog/keep-telegram-bot-online-24x7-free/)
 - [What Is a Keylogger? How It Steals Passwords and How to Protect Yourself](https://shubhranillayek.github.io/blog/what-is-a-keylogger-how-to-protect-yourself/)
-- [How to Build Your First AI Agent in Python (No API Key Needed)](https://shubhranillayek.github.io/blog/build-your-first-ai-agent-python/)
-- [How I Learned Python by Building Bots](https://shubhranillayek.github.io/blog/how-i-learned-python-building-bots/)
 
 **Recently updated projects**
 
