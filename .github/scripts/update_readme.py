@@ -20,6 +20,7 @@ BLOG_INDEX = "https://shubhranillayek.github.io/blog/"
 README = Path(__file__).resolve().parents[2] / "README.md"
 START = "<!-- AUTO-STATS:START -->"
 END = "<!-- AUTO-STATS:END -->"
+EXCLUDED_REPOS = {"krishna-home"}  # private project, never list publicly
 
 
 def fetch(url):
@@ -58,6 +59,7 @@ def build_section():
     recent = [
         r for r in repos
         if not r["fork"] and r["name"] not in (USER, f"{USER}.github.io")
+        and r["name"].lower() not in EXCLUDED_REPOS
     ][:5]
 
     blog_html = fetch(BLOG_INDEX)
