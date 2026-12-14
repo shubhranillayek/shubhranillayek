@@ -44,9 +44,9 @@ Python, JavaScript, Flask, FastAPI, Django, MongoDB, PostgreSQL, SQLite, Docker,
 
 **Latest from the blog**
 
+- [Why I Built BillDesk: Billing Software for Small Shops in India](https://shubhranillayek.github.io/blog/why-i-built-billing-software-small-shops-billdesk/)
 - [WhatsApp Automation for Small Shops in India: Real Cost and n8n Setup](https://shubhranillayek.github.io/blog/whatsapp-automation-small-shops-india-cost/)
 - [How to Keep a Telegram Bot Online 24x7 for Free (Python Guide)](https://shubhranillayek.github.io/blog/keep-telegram-bot-online-24x7-free/)
-- [What Is a Keylogger? How It Steals Passwords and How to Protect Yourself](https://shubhranillayek.github.io/blog/what-is-a-keylogger-how-to-protect-yourself/)
 
 **Recently updated projects**
 
