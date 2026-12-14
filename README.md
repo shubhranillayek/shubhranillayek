@@ -50,9 +50,10 @@ Python, JavaScript, Flask, FastAPI, Django, MongoDB, PostgreSQL, SQLite, Docker,
 
 **Recently updated projects**
 
-- [billdesk](https://github.com/shubhranillayek/billdesk) · Python · updated 2026-12-10
-- [ai-placement-career-system](https://github.com/shubhranillayek/ai-placement-career-system) · Python · updated 2026-12-08
-- [ai-email-template-generator](https://github.com/shubhranillayek/ai-email-template-generator) · JavaScript · updated 2026-11-20
+- [telegram-gemini-chatbot](https://github.com/shubhranillayek/telegram-gemini-chatbot) · updated 2026-12-14
+- [ai-email-template-generator](https://github.com/shubhranillayek/ai-email-template-generator) · JavaScript · updated 2026-12-14
+- [ai-placement-career-system](https://github.com/shubhranillayek/ai-placement-career-system) · Python · updated 2026-12-14
+- [billdesk](https://github.com/shubhranillayek/billdesk) · Python · updated 2026-12-14
 - [iplwale](https://github.com/shubhranillayek/iplwale) · updated 2026-11-20
 <!-- AUTO-STATS:END -->
 
