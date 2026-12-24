@@ -39,8 +39,8 @@ Python, JavaScript, Flask, FastAPI, Django, MongoDB, PostgreSQL, SQLite, Docker,
 ## Open source and latest work
 
 <!-- AUTO-STATS:START -->
-- **27 public repositories** on GitHub
-- **22 open-source pull requests merged** so far (agentest, Tadpole, GENesis-AGI, Namma-Agent, pulse, telesma)
+- **28 public repositories** on GitHub
+- **23 open-source pull requests merged** so far (agentest, Tadpole, GENesis-AGI, Namma-Agent, pulse, telesma)
 
 **Latest from the blog**
 
