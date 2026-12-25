@@ -40,7 +40,7 @@ Python, JavaScript, Flask, FastAPI, Django, MongoDB, PostgreSQL, SQLite, Docker,
 
 <!-- AUTO-STATS:START -->
 - **28 public repositories** on GitHub
-- **23 open-source pull requests merged** so far (agentest, Tadpole, GENesis-AGI, Namma-Agent, pulse, telesma)
+- **25 open-source pull requests merged** so far (agentest, Tadpole, GENesis-AGI, proxy-workbench, Namma-Agent, pulse, telesma)
 
 **Latest from the blog**
 
@@ -50,9 +50,9 @@ Python, JavaScript, Flask, FastAPI, Django, MongoDB, PostgreSQL, SQLite, Docker,
 
 **Recently updated projects**
 
+- [ai-placement-career-system](https://github.com/shubhranillayek/ai-placement-career-system) · Python · updated 2026-12-25
 - [telegram-gemini-chatbot](https://github.com/shubhranillayek/telegram-gemini-chatbot) · updated 2026-12-14
 - [ai-email-template-generator](https://github.com/shubhranillayek/ai-email-template-generator) · JavaScript · updated 2026-12-14
-- [ai-placement-career-system](https://github.com/shubhranillayek/ai-placement-career-system) · Python · updated 2026-12-14
 - [billdesk](https://github.com/shubhranillayek/billdesk) · Python · updated 2026-12-14
 - [iplwale](https://github.com/shubhranillayek/iplwale) · updated 2026-11-20
 <!-- AUTO-STATS:END -->
