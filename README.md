@@ -44,9 +44,9 @@ Python, JavaScript, Flask, FastAPI, Django, MongoDB, PostgreSQL, SQLite, Docker,
 
 **Latest from the blog**
 
+- [I Built a QR Ordering App for a Chai Stall, and the Demo Broke](https://shubhranillayek.github.io/blog/qr-ordering-app-chai-stall-demo-broke/)
 - [Why I Built BillDesk: Billing Software for Small Shops in India](https://shubhranillayek.github.io/blog/why-i-built-billing-software-small-shops-billdesk/)
 - [WhatsApp Automation for Small Shops in India: Real Cost and n8n Setup](https://shubhranillayek.github.io/blog/whatsapp-automation-small-shops-india-cost/)
-- [How to Keep a Telegram Bot Online 24x7 for Free (Python Guide)](https://shubhranillayek.github.io/blog/keep-telegram-bot-online-24x7-free/)
 
 **Recently updated projects**
 
