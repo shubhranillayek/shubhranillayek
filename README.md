@@ -44,17 +44,17 @@ Python, JavaScript, Flask, FastAPI, Django, MongoDB, PostgreSQL, SQLite, Docker,
 
 **Latest from the blog**
 
+- [How I Got 29 Pull Requests Merged in Open Source as a Student](https://shubhranillayek.github.io/blog/29-merged-pull-requests-open-source-student/)
 - [I Built a QR Ordering App for a Chai Stall, and the Demo Broke](https://shubhranillayek.github.io/blog/qr-ordering-app-chai-stall-demo-broke/)
 - [Why I Built BillDesk: Billing Software for Small Shops in India](https://shubhranillayek.github.io/blog/why-i-built-billing-software-small-shops-billdesk/)
-- [WhatsApp Automation for Small Shops in India: Real Cost and n8n Setup](https://shubhranillayek.github.io/blog/whatsapp-automation-small-shops-india-cost/)
 
 **Recently updated projects**
 
-- [ai-placement-career-system](https://github.com/shubhranillayek/ai-placement-career-system) · Python · updated 2026-12-25
+- [agentforge](https://github.com/shubhranillayek/agentforge) · Python · updated 2026-12-28
+- [ai-placement-career-system](https://github.com/shubhranillayek/ai-placement-career-system) · Python · updated 2026-12-27
 - [telegram-gemini-chatbot](https://github.com/shubhranillayek/telegram-gemini-chatbot) · updated 2026-12-14
 - [ai-email-template-generator](https://github.com/shubhranillayek/ai-email-template-generator) · JavaScript · updated 2026-12-14
 - [billdesk](https://github.com/shubhranillayek/billdesk) · Python · updated 2026-12-14
-- [iplwale](https://github.com/shubhranillayek/iplwale) · updated 2026-11-20
 <!-- AUTO-STATS:END -->
 
 This section updates itself daily via GitHub Actions — repo count, merged PRs, latest blog posts and recently updated projects come straight from the GitHub API and my blog, so the numbers here are never hand-typed.
