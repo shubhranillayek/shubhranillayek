@@ -40,11 +40,11 @@ Python, JavaScript, Flask, FastAPI, Django, MongoDB, PostgreSQL, SQLite, Docker,
 
 <!-- AUTO-STATS:START -->
 - **28 public repositories** on GitHub
-- **33 open-source pull requests merged** so far (agentest, Tadpole, proxy-workbench, GENesis-AGI, Namma-Agent, pulse, telesma)
+- **34 open-source pull requests merged** so far (agentest, Tadpole, proxy-workbench, GENesis-AGI, Namma-Agent, pulse, telesma)
 
 **Latest from the blog**
 
-- [How I Got 32 Pull Requests Merged in Open Source as a Student](https://shubhranillayek.github.io/blog/29-merged-pull-requests-open-source-student/)
+- [How I Got 33 Pull Requests Merged in Open Source as a Student](https://shubhranillayek.github.io/blog/29-merged-pull-requests-open-source-student/)
 - [I Built a QR Ordering App for a Chai Stall, and the Demo Broke](https://shubhranillayek.github.io/blog/qr-ordering-app-chai-stall-demo-broke/)
 - [Why I Built BillDesk: Billing Software for Small Shops in India](https://shubhranillayek.github.io/blog/why-i-built-billing-software-small-shops-billdesk/)
 
